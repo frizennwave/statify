@@ -2,10 +2,19 @@
 
 A dark-themed analytics dashboard built with Laravel 12, Livewire 3, and Bootstrap 5. Statify provides a clean and modern interface for monitoring traffic, revenue, and user behavior.
 
+### Home
 ![Home](./public/img/home.png)
+
+### Login
 ![Login](./public/img/login.png)
+
+### Dashboard
 ![Dashboard](./public/img/dashboard.png)
+
+### Settings
 ![Settings](./public/img/settings.png)
+
+
 
 ## Features
 
