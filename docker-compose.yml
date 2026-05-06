@@ -1,0 +1,19 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: Stastify-app
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      # Persist SQLite database & storage
+      - app_storage:/var/www/html/storage
+      - app_database:/var/www/html/database
+    env_file:
+      - .env
+
+volumes:
+  app_storage:
+  app_database:

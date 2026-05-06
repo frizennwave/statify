@@ -1,0 +1,137 @@
+// Google Fonts - Inter
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+// Statify Dark Theme Variables
+$body-bg: #0f1117;
+$body-color: #f1f5f9;
+$card-bg: #1a1d2e;
+$card-border-color: rgba(255, 255, 255, 0.06);
+$border-color: rgba(255, 255, 255, 0.08);
+
+$primary: #6366f1;
+$secondary: #64748b;
+$success: #22c55e;
+$info: #22d3ee;
+$warning: #f59e0b;
+$danger: #ef4444;
+
+$font-family-sans-serif: 'Inter', system-ui, sans-serif;
+$font-size-base: 0.9rem;
+
+$navbar-dark-color: #f1f5f9;
+$dropdown-bg: #1a1d2e;
+$dropdown-border-color: rgba(255, 255, 255, 0.08);
+$dropdown-link-color: #f1f5f9;
+$dropdown-link-hover-bg: rgba(99, 102, 241, 0.1);
+$dropdown-link-hover-color: #f1f5f9;
+$dropdown-divider-bg: rgba(255, 255, 255, 0.08);
+
+$input-bg: #0f1117;
+$input-color: #f1f5f9;
+$input-border-color: rgba(255, 255, 255, 0.1);
+$input-placeholder-color: #64748b;
+$input-focus-border-color: #6366f1;
+$input-focus-box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.2);
+
+$list-group-bg: transparent;
+$list-group-border-color: rgba(255, 255, 255, 0.06);
+$list-group-hover-bg: rgba(99, 102, 241, 0.05);
+$list-group-color: #f1f5f9;
+
+// Import Bootstrap
+@import "~bootstrap/scss/bootstrap";
+
+// Import Bootstrap Icons
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+// Sidebar
+.sidebar {
+    background-color: #1a1d2e;
+    border-right: 1px solid rgba(255, 255, 255, 0.06) !important;
+
+    .nav-link {
+        color: #94a3b8;
+        padding: 0.6rem 1rem;
+        border-radius: 0.5rem;
+        transition: all 0.2s;
+        font-size: 0.875rem;
+
+        &:hover {
+            background-color: rgba(99, 102, 241, 0.1);
+            color: #f1f5f9;
+        }
+
+        &.active {
+            color: #f1f5f9;
+            background-color: rgba(99, 102, 241, 0.2);
+            font-weight: 500;
+
+            i {
+                color: #6366f1;
+            }
+        }
+
+        i {
+            width: 1.25rem;
+        }
+    }
+
+    .nav-label {
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #475569;
+        padding: 0.5rem 1rem;
+        margin-top: 0.5rem;
+    }
+}
+
+.sidebar-mobile {
+    background-color: #1a1d2e !important;
+}
+
+// Cards
+.card {
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 0.75rem;
+
+    .card-header {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+}
+
+// Stat cards
+.stat-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    font-size: 1.1rem;
+}
+
+// Navbar mobile
+.navbar {
+    background-color: #1a1d2e;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+// Scrollbar
+::-webkit-scrollbar {
+    width: 4px;
+}
+::-webkit-scrollbar-track {
+    background: #0f1117;
+}
+::-webkit-scrollbar-thumb {
+    background: #2d3148;
+    border-radius: 2px;
+}
+
+.ps-lg-280px {
+    @include media-breakpoint-up(lg) {
+        padding-left: 280px;
+    }
+}
